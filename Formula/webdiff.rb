@@ -1,34 +1,38 @@
 class Webdiff < Formula
   desc "The Swiss Army knife for website quality."
   homepage "https://github.com/zoosky/webdiff#readme"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/zoosky/webdiff/releases/download/v0.2.0/webdiff_cli-aarch64-apple-darwin.tar.xz"
-      sha256 "b51d500973631fd9468e8e72e447b16c8d4e0c3d0d88cb0332e8126b560d5d7f"
+      url "https://github.com/zoosky/webdiff/releases/download/v0.3.0/webdiff_cli-aarch64-apple-darwin.tar.xz"
+      sha256 "fd95c9c4a3b971e72e534f34980bed8eeb0a3e063a2120be9b072e445306d163"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zoosky/webdiff/releases/download/v0.2.0/webdiff_cli-x86_64-apple-darwin.tar.xz"
-      sha256 "c9429f184ae2742d1b2752949b21c50d19d5144d3c7c4a711123ca6a78256d46"
+      url "https://github.com/zoosky/webdiff/releases/download/v0.3.0/webdiff_cli-x86_64-apple-darwin.tar.xz"
+      sha256 "67e373d20b56c16f3678efefe632297c7a7e4361934567ba134d5e76b8c43898"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/zoosky/webdiff/releases/download/v0.2.0/webdiff_cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9fd849250a37204e09b09618c2b13517ad4a35be1f01fe93558a9b4ab59d8811"
+      url "https://github.com/zoosky/webdiff/releases/download/v0.3.0/webdiff_cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3bde617ea11164ea08cab44928f948e288acee8972773dfe0f7b12296a33a187"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zoosky/webdiff/releases/download/v0.2.0/webdiff_cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "92a48e5baa246b2d7fc76518aaf9dbeb9921bea706d441623723d9df2b35e580"
+      url "https://github.com/zoosky/webdiff/releases/download/v0.3.0/webdiff_cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6c4539d6828d3a47e2872f9d793a33cf458d9fe9d3e7bec1ed4df6f2df4ccaa2"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
-    "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-unknown-linux-gnu":  {},
+    "aarch64-apple-darwin":               {},
+    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-unknown-linux-musl-dynamic": {},
+    "aarch64-unknown-linux-musl-static":  {},
+    "x86_64-apple-darwin":                {},
+    "x86_64-unknown-linux-gnu":           {},
+    "x86_64-unknown-linux-musl-dynamic":  {},
+    "x86_64-unknown-linux-musl-static":   {},
   }.freeze
 
   def target_triple
