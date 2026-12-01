@@ -1,25 +1,25 @@
 class Webdiff < Formula
   desc "The Swiss Army knife for website quality."
   homepage "https://github.com/zoosky/webdiff#readme"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/zoosky/webdiff/releases/download/v0.3.0/webdiff_cli-aarch64-apple-darwin.tar.xz"
-      sha256 "fd95c9c4a3b971e72e534f34980bed8eeb0a3e063a2120be9b072e445306d163"
+      url "https://github.com/zoosky/webdiff/releases/download/v0.4.0/webdiff_cli-aarch64-apple-darwin.tar.xz"
+      sha256 "a7fdffeb365e5078c994a41adc21091c99647f02bd4cd2d2143ce1fa0acde563"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zoosky/webdiff/releases/download/v0.3.0/webdiff_cli-x86_64-apple-darwin.tar.xz"
-      sha256 "67e373d20b56c16f3678efefe632297c7a7e4361934567ba134d5e76b8c43898"
+      url "https://github.com/zoosky/webdiff/releases/download/v0.4.0/webdiff_cli-x86_64-apple-darwin.tar.xz"
+      sha256 "fbd50a5ee28da31f767daab9056c50cf8bba2ee67210bc758e2ae64df96ff1b2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/zoosky/webdiff/releases/download/v0.3.0/webdiff_cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3bde617ea11164ea08cab44928f948e288acee8972773dfe0f7b12296a33a187"
+      url "https://github.com/zoosky/webdiff/releases/download/v0.4.0/webdiff_cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "457a1bef0642f40b00d7c331ee3eff4dac0ae36e949fc8e3f18f9b0d92cdf209"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zoosky/webdiff/releases/download/v0.3.0/webdiff_cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6c4539d6828d3a47e2872f9d793a33cf458d9fe9d3e7bec1ed4df6f2df4ccaa2"
+      url "https://github.com/zoosky/webdiff/releases/download/v0.4.0/webdiff_cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "836428bf494d3c09c9a905901ee78b2dd488e952874e46583265d83505405c29"
     end
   end
   license "MIT"
