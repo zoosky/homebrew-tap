@@ -1,20 +1,20 @@
 class Yqr < Formula
   desc "A jq-style CLI for YAML: query and surgically edit while preserving comments, quoting, and formatting byte-for-byte"
   homepage "https://zoosky.github.io/yqr/"
-  version "0.15.1"
+  version "0.15.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/zoosky/yqr/releases/download/v0.15.1/yqr-aarch64-apple-darwin.tar.xz"
-      sha256 "c7c10dafcbd6301b40d01bdb77a81d3889dd39ebd3b155c9b22aa892b4a8c0a3"
+      url "https://github.com/zoosky/yqr/releases/download/v0.15.2/yqr-aarch64-apple-darwin.tar.xz"
+      sha256 "86d203563d85284bacd52da3ce214fccb22cdd8b2dca7f153f8183255087dbed"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zoosky/yqr/releases/download/v0.15.1/yqr-x86_64-apple-darwin.tar.xz"
-      sha256 "dfdfb86f9d47611431d29a7d3d9bb4342869522822e5136279fdc56445c56275"
+      url "https://github.com/zoosky/yqr/releases/download/v0.15.2/yqr-x86_64-apple-darwin.tar.xz"
+      sha256 "f9a46b4123853552b8bb37792c11b09de55c191b214740561b03242cf2d5a80e"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/zoosky/yqr/releases/download/v0.15.1/yqr-x86_64-unknown-linux-musl.tar.xz"
-    sha256 "36af35a45f08db341d6911b78c1caeda8e1651b65506357fcbd8f0f1e0825d7f"
+    url "https://github.com/zoosky/yqr/releases/download/v0.15.2/yqr-x86_64-unknown-linux-musl.tar.xz"
+    sha256 "0ea4f6d0c90f04db7af020d64c657d581b25013745001c17b888bd8aef553b8e"
   end
   license any_of: ["MIT", "Apache-2.0"]
 
